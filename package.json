@@ -1,6 +1,6 @@
 {
   "name": "github-create-secret",
-  "description": "Simplest way to create a GitHub secret.",
+  "description": "Create or update encrypted GitHub Actions secrets from the CLI using a personal access token.",
   "homepage": "https://github.com/kikobeats/github-create-secret",
   "version": "1.2.5",
   "exports": {
@@ -23,8 +23,13 @@
     "url": "https://github.com/kikobeats/github-create-secret/issues"
   },
   "keywords": [
+    "actions",
+    "ci",
+    "cli",
     "create",
+    "encrypt",
     "github",
+    "repository",
     "secret",
     "token",
     "update"
